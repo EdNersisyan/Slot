@@ -1,0 +1,171 @@
+body{
+    background: black;
+}
+.main{
+    width: 750px;
+    height: 500px;
+    border: 3px solid limegreen;
+    box-shadow: 0 5px 30px limegreen;
+    position: absolute;
+    left: 15%;
+    top: 10%;
+    overflow: hidden;
+}
+.first{
+    width: 200px;
+    height: 350px;
+    border: 3px solid white;
+    box-shadow: 0 5px 20px white;
+    position: absolute;
+    left: 3%;
+    top: 14%;
+    overflow: hidden;
+}
+.second{
+    width: 200px;
+    height: 350px;
+    background: black;
+    border: 3px solid yellow;
+    box-shadow: 0 5px 20px yellow;
+    position: absolute;
+    left: 36%;
+    top: 14%;
+    overflow: hidden;
+}
+.third{
+    width: 200px;
+    height: 350px;
+    background: black;
+    border: 3px solid darkviolet;
+    box-shadow: 0 5px 20px darkviolet;
+    position: absolute;
+    left: 69%;
+    top: 14%;
+    overflow: hidden;
+}
+.s1{
+    width: 150px;
+    height: 200px;
+    position: absolute;
+    left: 20px;
+    top: -140px;
+}
+.b1{
+    width: 150px;
+    height: 200px;
+    position: absolute;
+    left: 20px;
+    top: 100px;
+}
+.l1{
+    width: 150px;
+    height: 200px;
+    position: absolute;
+    left: 20px;
+    top: 340px;
+}
+.le1{
+    width: 150px;
+    height: 200px;
+    position: absolute;
+    left: 20px;
+    top: 580px;
+}
+.st1{
+    width: 150px;
+    height: 200px;
+    position: absolute;
+    left: 20px;
+    top: 820px;
+}
+.spin{
+    position: absolute;
+    top: 60%;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotateX(0) translateZ(300px);
+    }
+    100% {
+        transform: rotateX(-360deg) translateZ(300px);
+    }
+}
+.rect{
+    position: absolute;
+    width: 15px;
+    height: 500px;
+    top: 10%;
+    left: 70%;
+    background: black;
+    border: 3px solid blue;
+    box-shadow: 0 5px 50px blue;
+}
+.cyr{
+    position: absolute;
+    top: -3%;
+    left: -30%;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    background: black;
+    border: 3px solid orangered;
+    box-shadow: 0 5px 20px orangered;
+}
+
+@keyframes down {
+    0%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(500px);
+    }
+    100%{
+        transform: translateY(-45%);
+    }
+}
+
+.figures{
+    width: 500px;
+    height: 50px;
+}
+.tab{
+    width: 200px;
+    height: 500px;
+    position: absolute;
+    background: black;
+    border: 3px solid limegreen;
+    box-shadow: 0 5px 50px limegreen;
+    top: 10%;
+    left: 80%;
+    border-spacing: 0 20px;
+}
+.a{
+    color: cyan;
+    font-size: 40px;
+    text-shadow: 0 2px 30px cyan;
+}
+.b{
+    border: none;
+    width: 200px;
+    background: black;
+    color: white;
+    font-size: 40px;
+    text-shadow: 0 2px 50px white;
+}
+.c{
+    border: none;
+    width: 200px;
+    background: black;
+    color: yellow;
+    font-size: 40px;
+    text-shadow: 0 2px 50px yellow;
+}
+.d{
+    border: none;
+    width: 200px;
+    background: black;
+    color: darkviolet;
+    font-size: 40px;
+    text-shadow: 0 2px 50px darkviolet;
+}

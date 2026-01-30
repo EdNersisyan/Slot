@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Slot</title>
+    <link rel="stylesheet" href="task6.css">
+</head>
+<body>
+<div class="main" id="main">
+    <div class="first" id="first">
+        <div class="spin" id="spin1">
+            <img src="./images/seven.jpg" class="s1" id="s1">
+            <img src="./images/bell.jpg" class="b1" id="b1">
+            <img src="./images/leaf.jpg" class="l1" id="l1">
+            <img src="./images/lemon.jpg" class="le1" id="le1">
+            <img src="./images/strawberry.jpg" class="st1" id="st1">
+        </div>
+    </div>
+    <div class="second" id="second">
+        <div class="spin" id="spin2">
+            <img src="./images/bell.jpg" class="b1" id="b2">
+            <img src="./images/seven.jpg" class="s1" id="s2">
+            <img src="./images/leaf.jpg" class="l1" id="l2">
+            <img src="./images/lemon.jpg" class="le1" id="le2">
+            <img src="./images/strawberry.jpg" class="st1" id="st2">
+        </div>
+    </div>
+    <div class="third" id="third">
+        <div class="spin" id="spin3">
+            <img src="./images/leaf.jpg" class="l1" id="l3">
+            <img src="./images/seven.jpg" class="s1" id="s3">
+            <img src="./images/bell.jpg" class="b1" id="b3">
+            <img src="./images/lemon.jpg" class="le1" id="le3">
+            <img src="./images/strawberry.jpg" class="st1" id="st3">
+        </div>
+    </div>
+</div>
+<div class="rect">
+    <div class="cyr" id="cyr" onclick="f()"></div>
+</div>
+<table class="tab">
+    <tr><td><div class="a" id="a">&nbsp&nbsp&nbspYou get</div></td></tr>
+    <tr><td><div><input type="text" class="b" id="b"></div></td></tr>
+    <tr><td><div><input type="text" class="c" id="c"></div></td></tr>
+    <tr><td><div><input type="text" class="d" id="d"></div></td></tr>
+</table>
+<script>
+    var pics1 = ["seven", "strawberry", "leaf", "lemon", "bell"];
+    var pics2 = ["seven", "strawberry", "leaf", "lemon", "bell"];
+    var pics3 = ["seven", "strawberry", "leaf", "lemon", "bell"];
+
+    function start() {
+        document.getElementById("spin1").style.animation = "spin 0.3s linear infinite";
+        document.getElementById("spin2").style.animation = "spin 0.3s linear infinite";
+        document.getElementById("spin3").style.animation = "spin 0.3s linear infinite";
+        document.getElementById("cyr").style.animation = "down 0.5s linear 1";
+        document.getElementById("b").value = "";
+        document.getElementById("c").value = "";
+        document.getElementById("d").value = "";
+
+        var pics1a = ["s1", "st1", "l1", "le1", "b1"];
+        var pics2a = ["s2", "st2", "l2", "le2", "b2"];
+        var pics3a = ["s3", "st3", "l3", "le3", "b3"];
+
+        //First start
+
+        for(var m = 0; m < pics1.length; m++) {
+            document.getElementById(pics1a[m]).style.display = "block";
+            document.getElementById("first").style.backgroundImage = '';
+        }
+
+        //Second start
+
+        for(var p = 0; p < pics1.length; p++) {
+            document.getElementById(pics2a[p]).style.display = "block";
+            document.getElementById("second").style.backgroundImage = '';
+        }
+
+        //Third start
+
+        for(var q = 0; q < pics1.length; q++) {
+            document.getElementById(pics3a[q]).style.display = "block";
+            document.getElementById("third").style.backgroundImage = '';
+        }
+
+
+    }
+
+        function stop(){
+        document.getElementById("cyr").style.animation = "down 0.5s linear 1";
+        document.getElementById("spin1").style.animation = "spin 1s linear 1";
+
+        //First stop
+
+            var pics1a = ["s1", "st1", "l1", "le1", "b1"];
+            var i = Math.floor(Math.random() * pics1.length);
+
+            for(var m = 0; m < pics1.length; m++) {
+                document.getElementById(pics1a[m]).style.display = "none";
+                document.getElementById("first").style.backgroundImage =
+                    'url("./images/' + pics1[i] + '.jpg")';
+                document.getElementById("first").style.backgroundRepeat = "no-repeat";
+                document.getElementById("first").style.backgroundSize = "150px 200px";
+                document.getElementById("first").style.backgroundPosition = "center center";
+            }
+
+            //Second stop
+
+            var pics2a = ["s2", "st2", "l2", "le2", "b2"];
+            var k = Math.floor(Math.random() * pics2.length);
+
+            for(var j = 0; j < pics2.length; j++) {
+                document.getElementById(pics2a[j]).style.display = "none";
+                document.getElementById("second").style.backgroundImage =
+                    'url("./images/' + pics2[k] + '.jpg")';
+                document.getElementById("second").style.backgroundRepeat = "no-repeat";
+                document.getElementById("second").style.backgroundSize = "150px 200px";
+                document.getElementById("second").style.backgroundPosition = "center center";
+            }
+
+            //Third stop
+
+            var pics3a = ["s3", "st3", "l3", "le3", "b3"];
+            var q = Math.floor(Math.random() * pics3.length);
+
+            for(var p = 0; p < pics3.length; p++) {
+                document.getElementById(pics3a[p]).style.display = "none";
+                document.getElementById("third").style.backgroundImage =
+                    'url("./images/' + pics3[q] + '.jpg")';
+                document.getElementById("third").style.backgroundRepeat = "no-repeat";
+                document.getElementById("third").style.backgroundSize = "150px 200px";
+                document.getElementById("third").style.backgroundPosition = "center center";
+            }
+
+
+            document.getElementById("b").value = pics1[i];
+            document.getElementById("b").value[0].toUpperCase();
+            document.getElementById("c").value = pics2[k];
+            document.getElementById("c").value[0].toUpperCase();
+            document.getElementById("d").value = pics3[q];
+            document.getElementById("d").value[0].toUpperCase();
+        }
+
+
+
+
+    var abc = true;
+    function f() {
+        if (abc) start();
+        else stop();
+        abc = !abc;
+    }
+
+</script>
+</body>
+</html>
